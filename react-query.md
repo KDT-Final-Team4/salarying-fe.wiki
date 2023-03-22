@@ -6,7 +6,7 @@
 
 ### 리액트쿼리 설치
 
-> `npm install tanstack/react-query`
+> `npm install @tanstack/react-query`
 
 ### 리액트쿼리 사용
 
